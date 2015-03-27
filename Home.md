@@ -6,3 +6,6 @@ The project is a RESTful IIS/ASP.NET Web API that sits on-top of a pluggable sto
 
 - Metadata discovery - enables clients to discover the 3D object sets in storage.
 - Asset streaming - delivery of the cube metadata, models, and textures.
+
+##Contributing Guide##
+Seen something that you'd like to fix?  Or interested in contributing to this project?  Read the [[Contributor Guide]] first.
