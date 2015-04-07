@@ -1,6 +1,9 @@
 # Source Files
 
+In progress...
+
 ### Sample Directory Structure
+Applies to Azure Blob Storage or Disk Storage
 
 ```
 Rabbit
