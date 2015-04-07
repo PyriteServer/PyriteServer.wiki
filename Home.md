@@ -8,7 +8,7 @@ The project is a RESTful ASP.NET Web API that sits on-top of a pluggable storage
 - Asset streaming - delivery of the cube metadata, meshes, and textures.
 
 ##Source Data##
-The Pyrite server uses a data set generated from PyriteCLI.  The input format is WaveFront OBJ.  The generated cube set from the preprocessor is stored in a manner compatible with one of the Pyrite storage plugins.  Currently this includes Azure Blob Storage and basic disk storage.  See the [[Source Data]] page for details.
+The Pyrite server uses a data set generated from [PyriteCLI](https://github.com/PyriteServer/PyriteCli).  The input format is WaveFront OBJ.  The generated cube set from the preprocessor is stored in a manner compatible with one of the Pyrite storage plugins.  Currently this includes Azure Blob Storage and basic disk storage.  See the [[Source Data]] page for details.
 
 ##Contributing Guide##
 Seen something that you'd like to fix?  Or interested in contributing to this project?  Read the [[Contributor Guide]] first.
