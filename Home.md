@@ -1,11 +1,11 @@
 #About#
-Pyrite3D is an experimental project that manages and delivers sets of 3D models from cloud storage service such as Azure Blob Store.  The models are carved into uniformly sized cubes in storage hence the name.
+Pyrite3D is an experimental project to stream very large 3D models to clients from the cloud. Large meshes and textures are preprocessed through PyriteCLI where they are sliced in a three dimensional cube space. The cubes are stored at various levels of vertex simplification and streamed on-demand to a client such as Unity3D.
 
 ##Digest##
-The project is a RESTful IIS/ASP.NET Web API that sits on-top of a pluggable storage provider with access to data and metadata for 3D models.  It is roughly divided into two suites of services:  
+The project is a RESTful ASP.NET Web API that sits on-top of a pluggable storage provider with access to the processed 3D data.  It is roughly divided into two suites of services:  
 
-- Metadata discovery - enables clients to discover the 3D object sets in storage.
-- Asset streaming - delivery of the cube metadata, models, and textures.
+- Metadata discovery - enables clients to discover the 3D object sets in storage at various levels of detail.
+- Asset streaming - delivery of the cube metadata, meshes, and textures.
 
 ##Contributing Guide##
 Seen something that you'd like to fix?  Or interested in contributing to this project?  Read the [[Contributor Guide]] first.
