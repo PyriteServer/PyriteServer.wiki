@@ -7,4 +7,6 @@ I researched many implementations while learning about Octrees. There are many i
 - incomplete/poorly engineered.
 - required Unity/other non-server friendly framework
 
-Much credit to Eric Nevala's [Introduction to OctTrees](http://www.gamedev.net/page/resources/_/technical/game-programming/introduction-to-octrees-r3529) - a great starting point in understanding and fairly complete implementation.
+Much credit to Eric Nevala's [Introduction to OctTrees](http://www.gamedev.net/page/resources/_/technical/game-programming/introduction-to-octrees-r3529) - a great starting point in both understanding and reasonable public domain implementation to seed our development from.
+
+I invested much time in a decent C# Generics implementation untethered from gaming constructors.  Much time was spent in the covariant aspects of the contained types.
