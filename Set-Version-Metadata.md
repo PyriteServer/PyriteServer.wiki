@@ -2,4 +2,4 @@ A Set is the logical container for one or more versions of the processed 3D mode
 
 See Also
 * [[Data Model]]
-* [[Detail Level]] 
+* [[Detail Level Metadata]] 
