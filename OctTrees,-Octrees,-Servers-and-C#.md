@@ -1,8 +1,6 @@
-Riddle me this when is an OctTree not an OctTree - when it's an Octree :)
+Riddle me this when is an OctTree not an OctTree - when it's an Octree :)  Octree (short for Octal Tree) is a specialized class of data structure for indexing and storing spatial data such as the cubed models that Pyrite delivers.
 
-We wanted to use an behind the Web API to efficiently spatially index and query the available cubes in model.  I initially looked around for an implementation and learning resources on the web.  
-
-There are many that are close to fitting 80-90% of the problem domain, but invariably fell at one or more show stopping issues these included:
+I researched many implementations while learning about Octrees. There are many is C/C++, and Java - primarily written with client libraries and most often gaming in mind.  There are many that are close to fitting 80-90% of the problem domain, but invariably fell at one or more show stopping issues these included:
 
 - different/wrong language
 - lacked query tools
