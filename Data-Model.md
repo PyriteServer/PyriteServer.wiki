@@ -1,9 +1,7 @@
 The Pyrite data model is composed as follows:
 
-```
-[[Sets]]
+- [[Sets]]
   - [[Versions]]
     - [[Detail Levels]]
-      - [[Models]
-      - [[Textures]]  
-```
+      - [[Models]]
+      - [[Textures]]
