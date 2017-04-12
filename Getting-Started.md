@@ -1,4 +1,4 @@
-##Sample Walkthrough
+## Sample Walkthrough
 
 >**Required Tools**
 >64-bit Windows PC (8.1 or later)
@@ -6,7 +6,7 @@
 >Unity 5.2 or later
 >Git
 
-###Slicing
+### Slicing
 >Slicing is the process of preparing our data for use in the Pyrite system.  We use the Pyrite command line interface to partition our mesh data and textures into smaller chunks for streaming.  A pre-requisite to slicing is having our mesh data available at various quality levels, which is easily done with the free Meshlab tool.  For this walkthrough however, we have provided license-free data for you to work with.
 
 >Note: We will be using a sandbox folder located at d:\pyrite for all of these instructions.  Alter the commands as appropriate for your environment.
@@ -14,14 +14,14 @@
 #####Get PyriteCLI binaries
 Download the latest release build from https://github.com/PyriteServer/PyriteCli/releases and decompress.
 
-#####Get the sample mesh data
+##### Get the sample mesh data
 Download and decompress the mesh data from our repository https://github.com/PyriteServer/PyriteCli/tree/master/SampleModel.
 
 >The mesh data is provided as three quality levels of the same mesh file.  These files are all extremely small meshes by Pyrite standards, but their smaller sizes will dramatically reduce processing time, allowing you to test the process more quickly.
 
 
 
-#####Process the meshes
+##### Process the meshes
 Each of the three meshes must be processed into a different level of detail for the server.  Use the three provided processing commands as reasonable settings for the sample data.
 
 >Tip: Each of the slicing commands specifies the number of divisions with -x (y and z are optional, since we specify cubical slicing with -c which forces equal slicing in all dimensions).  The texture is partitioned based on the -u and -v parameters, and all data is output into folders named L1, L2, and L3 respectively.  These represent three quality levels available to the server.  As the quality of input data increases, the density of our slicing increases accordingly.
@@ -41,8 +41,8 @@ pyritecli -x 3 -u 3 -v 3 -p -c -s 0.25 -t d:\pyrite\sample\model.jpg d:\pyrite\o
 ```
  On a modern desktop machine, this slicing may take 20 to 30 minutes.
  
-###Server
-#####Prepare the set configuration data
+### Server
+##### Prepare the set configuration data
 To serve this data in the Pyrite server, we must provide configuration about our specific data set, as well as a server configuration that specifies which sets should be loaded.
 
 In the root of your output folder (d:\pyrite\output) create a file named index.json with the following contents:
@@ -71,7 +71,7 @@ Next to your index.json, create another file named demosets.json with the follow
 ```
 Be sure to update the URL appropriately to point to your index.json.  Note that this is an array of sets, which contain an array of versions.  A single server instance can serve any number of versions of any number of sets.
 
-#####Clone the server
+##### Clone the server
 
 Clone the PyriteServer repo
 ```bat
@@ -80,7 +80,7 @@ cd d:\pyrite\PyriteServer
 git clone https://github.com/PyriteServer/PyriteServer.git
 ```
 
-#####Configure the server
+##### Configure the server
 After cloning open PyriteServer.sln with Visual Studio 2015.
 
 We'll need to enter the location of our demosets.json in the **web.config**.  Open the web.config and enter the correct path for the SetRootUrl.
@@ -90,7 +90,7 @@ We'll need to enter the location of our demosets.json in the **web.config**.  Op
 ```
 >Tip: This can point to a local file, as in the example, or to a blob in Azure.  If you provide an Azure URL we look at the "Storage" App Setting for an Azure Storage connection string and dynamically handle authentication for all URL's if we find it.
 
-#####Run and test the server
+##### Run and test the server
 
 Ensure PyriteServer is your default project, and **run the server** from Visual Studio.  It should launch your default browser to our basic server UI.
 
@@ -98,8 +98,8 @@ Ensure PyriteServer is your default project, and **run the server** from Visual 
 
 >This server browser UI demonstrates some of the basic RESTful API calls and lets you navigate your dataset.  Press "Send Request" to enumerate loaded sets, and your Sample set should be returned.  You can then drill into the set's versions and metadata.
 
-###Client
-#####Stream your mesh to Unity
+### Client
+##### Stream your mesh to Unity
 
 Clone the Unity demo application repo and open in Unity3D.
 ```bat
